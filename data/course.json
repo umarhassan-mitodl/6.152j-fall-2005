@@ -1,0 +1,56 @@
+{
+  "term": "Fall",
+  "year": "2005",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Nanotechnology"
+    ],
+    [
+      "Engineering",
+      "Mechanical Engineering",
+      "Microtechnology"
+    ],
+    [
+      "Engineering",
+      "Electrical Engineering"
+    ]
+  ],
+  "legacy_uid": "93e200e6-ea4a-70cf-24a7-b45b39b9b496",
+  "instructors": {
+    "content": [
+      "2eaeb9e4-1773-9873-b7a4-56e771449fea",
+      "4ceefbf4-d227-9cc9-e7bf-881ed167cc62",
+      "2569db70-fdfa-47f8-e441-378dc33e1176"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "29a9543f-74f2-a77a-a606-d3f7898a4d08",
+    "website": "6-152j-micro-nano-processing-technology-fall-2005"
+  },
+  "course_title": "Micro/Nano Processing Technology",
+  "course_description": "This course introduces the theory and technology of micro/nano fabrication. Lectures and laboratory sessions focus on basic processing techniques such as diffusion, oxidation, photolithography, chemical vapor deposition, and more. Through team lab assignments, students are expected to gain an understanding of these processing techniques, and how they are applied in concert to device fabrication. Students enrolled in this course have a unique opportunity to fashion and test micro/nano-devices, using modern techniques and technology.\n",
+  "department_numbers": [
+    "6",
+    "3"
+  ],
+  "extra_course_numbers": "3.155J",
+  "primary_course_number": "6.152J",
+  "course_image_thumbnail": {
+    "content": "fe9d4351-faa3-f07a-5622-2fc76a671557",
+    "website": "6-152j-micro-nano-processing-technology-fall-2005"
+  },
+  "learning_resource_types": [
+    "Problem Sets with Solutions",
+    "Exams with Solutions",
+    "Lecture Notes"
+  ],
+  "site_uid": "fa8f0d75-a129-49f2-b315-b3cf2c1bd239",
+  "site_short_id": "6.152j-fall-2005",
+  "site_url_path": "courses/6-152j-micro-nano-processing-technology-fall-2005",
+  "title": "Course Metadata"
+}
